@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DulaChem — 5-Day Malt & Cereal Biscuit Online Training</title>
+  <style>
+    :root {
+      --primary: #1b4332;
+      --accent: #d97706;
+      --bg: #f4f7f5;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --border: #d1d5db;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1ebe5d;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+    }
+    .container {
+      max-width: 560px;
+      margin: 0 auto;
+      background: var(--card);
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.07);
+      overflow: hidden;
+      border-top: 6px solid var(--primary);
+    }
+    .header {
+      background: linear-gradient(135deg, #1b4332, #2d6a4f);
+      color: #fff;
+      padding: 24px 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .header h1 {
+      margin: 0 0 8px;
+      font-size: 20px;
+      line-height: 1.35;
+    }
+    .header p {
+      margin: 0;
+      font-size: 13.5px;
+      opacity: 0.92;
+      line-height: 1.5;
+    }
+    .info-box {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      margin: 18px 20px 0;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .info-box strong { color: var(--primary); }
+    .bank-box {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      margin: 12px 20px 0;
+      padding: 14px 16px;
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+    .copy-btn {
+      margin-top: 8px;
+      background: #1f2937;
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    form {
+      padding: 20px;
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 14px;
+      margin-bottom: 6px;
+    }
+    input[type="text"],
+    input[type="tel"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 14.5px;
+      background: #fff;
+      transition: border-color 0.2s;
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+    }
+    .checkbox-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: #f9fafb;
+      border: 1.5px solid var(--border);
+      padding: 12px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 13.5px;
+      line-height: 1.45;
+    }
+    .checkbox-card input {
+      margin-top: 3px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary);
+    }
+    .submit-btn {
+      width: 100%;
+      background: var(--whatsapp);
+      color: #fff;
+      border: none;
+      padding: 14px 18px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+      transition: background 0.2s;
+    }
+    .submit-btn:hover { background: var(--whatsapp-dark); }
+    .note {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <span class="badge">ආසන 30කට සීමා වේ • 5-Day Live Online</span>
+      <h1>DulaChem — Malt, Innovative Malt & Cereal Biscuit නිෂ්පාදන පුහුණුව</h1>
+      <p>Lead Instructor: Eng. K.P.K. Geekiyanage (BSc Eng Hons Moratuwa | MPhil | MSc | PhD Reading | MIESL)</p>
+    </div>
+
+    <div class="info-box">
+      <strong>💰 Course Fee:</strong><br />
+      • නව සහභාගිවන්නන්ට: <strong>රු. 4,000</strong><br />
+      • පරණ ශිෂ්‍යයන්ට (Past DulaChem Students): <strong>රු. 3,000</strong>
+    </div>
+
+    <div class="bank-box">
+      <strong>🏦 Bank Transfer Details (BOC):</strong><br />
+      • Bank: Bank of Ceylon (BOC) — Agalawatta<br />
+      • Account Name: <strong>K.G.Kushan Prasanga</strong><br />
+      • Account Number: <strong id="accNo">84143377</strong><br />
+      <button type="button" class="copy-btn" onclick="copyAcc()">📋 Account Number Copy කරන්න</button>
+    </div>
+
+    <form id="regForm" onsubmit="sendToWhatsApp(event)">
+      <div class="field">
+        <label for="fullName">1. සම්පූර්ණ නම (Full Name) *</label>
+        <input type="text" id="fullName" placeholder="ඔබේ සම්පූර්ණ නම ඇතුළත් කරන්න" required />
+      </div>
+
+      <div class="field">
+        <label for="whatsappNo">2. WhatsApp අංකය (WhatsApp Number) *</label>
+        <input type="tel" id="whatsappNo" placeholder="උදා: 077 123 4567" required />
+      </div>
+
+      <div class="field">
+        <label for="category">3. ශිෂ්‍ය කාණ්ඩය (Course Fee Category) *</label>
+        <select id="category" required>
+          <option value="">-- තෝරන්න --</option>
+          <option value="නව සහභාගිවන්නෙක් (රු. 4,000)">නව සහභාගිවන්නෙක් (රු. 4,000)</option>
+          <option value="දැනට DulaChem හදාරන / පරණ ශිෂ්‍යයෙක් (රු. 3,000)">දැනට DulaChem හදාරන / පරණ ශිෂ්‍යයෙක් (රු. 3,000)</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="paymentRef">4. ගෙවීම කළ විස්තරය / Bank Reference *</label>
+        <input type="text" id="paymentRef" placeholder="උදා: BOC Online Transfer / Slip Reference අංකය" required />
+      </div>
+
+      <div class="field">
+        <label for="questions">5. පාඨමාලාව පිළිබඳ ඔබට අසන්නට ඇති ප්‍රශ්න (අවශ්‍ය නම්)</label>
+        <textarea id="questions" rows="2" placeholder="ඔබට විශේෂයෙන් දැනගැනීමට අවශ්‍ය දෙයක් තිබේ නම් මෙතැන ලියන්න..."></textarea>
+      </div>
+
+      <div class="field">
+        <label class="checkbox-card">
+          <input type="checkbox" id="slipCheck" required />
+          <span>බැංකු ගෙවීම සිදු කර ඇති අතර, <strong>Payment Slip එක</strong> දැන් WhatsApp මඟින් එවමි. *</span>
+        </label>
+      </div>
+
+      <button type="submit" class="submit-btn">
+        📲 Send Registration to WhatsApp
+      </button>
+
+      <div class="note">
+        Button එක එබූ පසු WhatsApp විවෘත වේ. එහි සැකසුණු පණිවිඩය Send කර, ඔබේ Payment Slip එකද එම chat එකටම attach කර එවන්න.
+      </div>
+    </form>
+  </div>
+
+  <script>
+    function copyAcc() {
+      navigator.clipboard.writeText("84143377");
+      alert("Account Number (84143377) copy විය!");
+    }
+
+    function sendToWhatsApp(e) {
+      e.preventDefault();
+
+      const name = document.getElementById("fullName").value.trim();
+      const wa = document.getElementById("whatsappNo").value.trim();
+      const category = document.getElementById("category").value;
+      const ref = document.getElementById("paymentRef").value.trim();
+      const q = document.getElementById("questions").value.trim() || "නැත";
+      const slipOk = document.getElementById("slipCheck").checked ? "ඔව් (Slip එක WhatsApp මඟින් එවමි)" : "නැත";
+
+      const message =
+        `*DulaChem — 5-Day Malt & Cereal Biscuit Course Registration*\n\n` +
+        `👤 *නම:* ${name}\n` +
+        `📱 *WhatsApp:* ${wa}\n` +
+        `🎓 *කාණ්ඩය:* ${category}\n` +
+        `🏦 *Payment Ref:* ${ref}\n` +
+        `✅ *Slip තත්ත්වය:* ${slipOk}\n` +
+        `❓ *ප්‍රශ්න:* ${q}\n\n` +
+        `_(මෙම පණිවිඩය සමඟ Payment Slip එකද attach කර එවන්න)_`;
+
+      // 070 40 40 776 -> 94704040776
+      const phoneNumber = "94704040776";
+      const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
